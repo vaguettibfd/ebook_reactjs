@@ -7,7 +7,7 @@ Aplicação FrontEnd desenvolvida em **ReactJS** para gerenciamento de **Pessoas
 ## 🌐 Deploy da Aplicação
 
 - 🔗 **FrontEnd (produção):**  
-  https://ebook-reactjs..vercel.app/
+  https://ebook-reactjs.vercel.app/
 
 - 🔗 **BackEnd (API REST):**  
   https://backend-pessoas.vercel.app/
