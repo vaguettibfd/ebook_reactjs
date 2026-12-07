@@ -7,7 +7,7 @@ Aplicação FrontEnd desenvolvida em **ReactJS** para gerenciamento de **Pessoas
 ## 🌐 Deploy da Aplicação
 
 - 🔗 **FrontEnd (produção):**  
-  https://crud-pessoas-flame.vercel.app/
+  https://ebook-reactjs..vercel.app/
 
 - 🔗 **BackEnd (API REST):**  
   https://backend-pessoas.vercel.app/
@@ -17,7 +17,8 @@ Aplicação FrontEnd desenvolvida em **ReactJS** para gerenciamento de **Pessoas
 ## 📦 Repositórios do Projeto
 
 - 🔗 **FrontEnd (ReactJS):**  
-  https://github.com/vaguettibfd/ReactJSBFD
+  https://github.com/vaguettibfd/ebook_reactjs
+
 
 - 🔗 **BackEnd (Node.js + Express + MongoDB):**  
   https://github.com/vaguettibfd/backend_pessoas
